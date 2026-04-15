@@ -19,7 +19,7 @@
 - Aprimorando habilidades em SQL e visualização de dados
 
 📌 Objetivo:
-Atuar na área de dados ou suporte técnico, contribuindo com análise, identificação de padrões e melhoria contínua de sistemas.
+Atuar na área de análise de dados ou engenharia de dados, contribuindo com análise, identificação de padrões e melhoria contínua de sistemas.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
